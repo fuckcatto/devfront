@@ -1,18 +1,21 @@
-<div align="center">
+<img src="docs/readme/cover.svg" width="100%" alt="devfront — illustrated project cover">
 
-# devfront
+<p align="center"><a href="#roadmap"><b>Roadmap</b></a> · <a href="https://github.com/fuckcatto/devfront/issues">Suggest a feature</a></p>
 
-**A better way to introduce yourself.**
+Create a GitHub profile that feels like you. Devfront's goal is a visual editor for layouts, templates, media and README assets, with a preview before publishing.
 
-Create a GitHub profile that feels like you.
+## The experience
 
-[Roadmap](#roadmap) · [Feedback](https://github.com/fuckcatto/devfront/issues)
+| Design | Preview | Publish |
+|:---|:---|:---|
+| Arrange your sections | Check light and dark themes | Export or publish to your profile |
+| Customize your own look | See your changes before committing | Keep control of your repository |
 
-</div>
+<details><summary>What is available today?</summary>
 
----
+Devfront is in development, not a public beta. The visual above illustrates the editor direction rather than a live product screenshot. This public repository is for documentation and feedback; the application implementation is separate. No sign-up, payment or publishing is being offered here.
 
-Devfront is a visual customization platform for GitHub profiles. Design your README, choose a template, upload images and GIFs, and publish to your own GitHub profile repository.
+</details>
 
 ## Roadmap
 
