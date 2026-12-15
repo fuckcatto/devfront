@@ -1,38 +1,27 @@
-<img src="docs/readme/cover.svg" width="100%" alt="devfront — illustrated project cover">
+<img src="docs/readme/cover.svg" width="100%" alt="Devfront — project illustration">
 
-<p align="center"><a href="#roadmap"><b>Roadmap</b></a> · <a href="https://github.com/fuckcatto/devfront/issues">Suggest a feature</a></p>
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED · IN DEVELOPMENT — Public roadmap and feedback only">
 
-Create a GitHub profile that feels like you. Devfront's goal is a visual editor for layouts, templates, media and README assets, with a preview before publishing.
+<p><a href="#roadmap"><img src="docs/readme/action-0.svg" width="180" alt="Roadmap"></a> <a href="../../issues"><img src="docs/readme/action-1.svg" width="180" alt="Feedback"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Project rules"></a></p>
 
-## The experience
+## Overview
 
-| Design | Preview | Publish |
-|:---|:---|:---|
-| Arrange your sections | Check light and dark themes | Export or publish to your profile |
-| Customize your own look | See your changes before committing | Keep control of your repository |
-
-<details><summary>What is available today?</summary>
-
-Devfront is in development, not a public beta. The visual above illustrates the editor direction rather than a live product screenshot. This public repository is for documentation and feedback; the application implementation is separate. No sign-up, payment or publishing is being offered here.
-
-</details>
+A visual GitHub profile editor with templates, media and preview-before-publishing. The application is not publicly available.
 
 ## Roadmap
 
-| Milestone | Status |
-| --- | --- |
-| Editor and export foundation | In development |
-| GitHub authentication and publishing | Planned |
-| Official template collection | Planned |
-| Discovery and community | Planned |
-| Public beta | Planned |
+**In development** — editor and export foundation.
 
-Devfront is not yet publicly available. This repository is the public home for documentation, feedback and future open-source utilities. The application source is maintained separately.
+**Planned** — authentication, publishing, templates, discovery and public beta.
 
-## Feedback
+<details><summary>What this repository contains</summary>
 
-Use [GitHub Issues](https://github.com/fuckcatto/devfront/issues) for suggestions and bug reports. Never include access tokens or other private information.
+Public documentation and feedback only. The private application implementation is maintained separately. No public signup or paid access is available here.
 
----
+</details>
 
-© Devfront. All rights reserved unless a file explicitly states otherwise.
+## Project rules
+
+- No public access to or use of the application without permission.
+- No copying, rebranding, modification or redistribution of the implementation without permission.
+- Feedback and feature suggestions are welcome; they do not grant access to the application.
