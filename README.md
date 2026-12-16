@@ -1,6 +1,6 @@
 <img src="docs/readme/cover.svg" width="100%" alt="Devfront — project illustration">
 
-<img src="docs/readme/access.svg" width="100%" alt="CLOSED · IN DEVELOPMENT — Public roadmap and feedback only">
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE · IN DEVELOPMENT — Intended for users · application implementation proprietary">
 
 <p><a href="#roadmap"><img src="docs/readme/action-0.svg" width="180" alt="Roadmap"></a> <a href="../../issues"><img src="docs/readme/action-1.svg" width="180" alt="Feedback"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Project rules"></a></p>
 
@@ -22,6 +22,6 @@ Public documentation and feedback only. The private application implementation i
 
 ## Project rules
 
-- No public access to or use of the application without permission.
+- Users may use Devfront as intended when it becomes available. Its source code remains proprietary.
 - No copying, rebranding, modification or redistribution of the implementation without permission.
-- Feedback and feature suggestions are welcome; they do not grant access to the application.
+- Feedback and feature suggestions are welcome; they do not grant permission to reuse the application source.
